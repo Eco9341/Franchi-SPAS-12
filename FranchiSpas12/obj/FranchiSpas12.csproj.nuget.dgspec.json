@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\SPT 4.1\\MOD_DEV\\Franchi-SPAS-12\\FranchiSpas12\\FranchiSpas12.csproj": {}
+    "C:\\SPT 5.0\\Franchi-SPAS-12\\FranchiSpas12\\FranchiSpas12.csproj": {}
   },
   "projects": {
-    "C:\\SPT 4.1\\MOD_DEV\\Franchi-SPAS-12\\FranchiSpas12\\FranchiSpas12.csproj": {
-      "version": "1.0.1",
+    "C:\\SPT 5.0\\Franchi-SPAS-12\\FranchiSpas12\\FranchiSpas12.csproj": {
+      "version": "3.0.0",
       "restore": {
-        "projectUniqueName": "C:\\SPT 4.1\\MOD_DEV\\Franchi-SPAS-12\\FranchiSpas12\\FranchiSpas12.csproj",
+        "projectUniqueName": "C:\\SPT 5.0\\Franchi-SPAS-12\\FranchiSpas12\\FranchiSpas12.csproj",
         "projectName": "Franchi-Spas-12",
-        "projectPath": "C:\\SPT 4.1\\MOD_DEV\\Franchi-SPAS-12\\FranchiSpas12\\FranchiSpas12.csproj",
+        "projectPath": "C:\\SPT 5.0\\Franchi-SPAS-12\\FranchiSpas12\\FranchiSpas12.csproj",
         "packagesPath": "C:\\Users\\mastr\\.nuget\\packages\\",
-        "outputPath": "C:\\SPT 4.1\\MOD_DEV\\Franchi-SPAS-12\\FranchiSpas12\\obj\\",
+        "outputPath": "C:\\SPT 5.0\\Franchi-SPAS-12\\FranchiSpas12\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\mastr\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -46,21 +46,21 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "dependencies": {
-            "SPTarkov.Common": {
+            "SPTushonka.Common": {
               "target": "Package",
-              "version": "[4.1.2, )"
+              "version": "[5.0.1, )"
             },
-            "SPTarkov.DI": {
+            "SPTushonka.DI": {
               "target": "Package",
-              "version": "[4.1.2, )"
+              "version": "[5.0.1, )"
             },
-            "SPTarkov.Server.Core": {
+            "SPTushonka.Server.Core": {
               "target": "Package",
-              "version": "[4.1.2, )"
+              "version": "[5.0.1, )"
             },
             "WTT-ServerCommonLib": {
               "target": "Package",
-              "version": "[3.0.3, )"
+              "version": "[3.0.8, )"
             }
           },
           "imports": [
